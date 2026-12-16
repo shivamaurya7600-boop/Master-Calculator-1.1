@@ -1,0 +1,6 @@
+{
+  "name": "Master Calculator",
+  "description": "All-in-one AMOLED dark mode calculator with scientific functions, unit converter, EMI calculator, discount tool, history, and notes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
